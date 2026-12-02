@@ -2,4 +2,5 @@
 __pycache__/
 .env
 chroma_db/
-data/docs/data/unused/
+data/docs/
+data/unused/
