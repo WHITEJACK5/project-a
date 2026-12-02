@@ -36,3 +36,13 @@ def score_loan(loan: LoanInput) -> dict:
     if r.status_code >= 400:
         raise RuntimeError(f"API said {r.status_code}: {r.text}")
     return r.json()
+
+@tool
+def explain_loan(loan: LoanInput) -> dict:
+    """Get the default probability AND the top reasons (SHAP features) for ONE loan.
+    Use this when the user asks why a loan is risky, rejected or approved."""
+    payload = loan.model_dump() if hasattr(loan, "model_dump") else dict(loan)
+    r = httpx.post("http://127.0.0.1:8000/explain", json=payload, timeout=30)
+    if r.status_code >= 400:
+        raise RuntimeError(f"API said {r.status_code}: {r.text}")
+    return r.json()
