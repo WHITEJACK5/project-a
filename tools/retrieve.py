@@ -17,6 +17,7 @@ ABBR = {
     "digital lending app": "DLA",
     "regulated entit": "RE",
     "credit information compan": "CIC",
+    "stored": "Storage of data servers located within India",
 }
 STOP = {"what", "is", "the", "a", "an", "of", "for", "to", "and", "or", "in", "on",
         "by", "how", "should", "must", "when", "which", "does", "do", "are", "be",
