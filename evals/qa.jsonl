@@ -1,0 +1,29 @@
+{"kind":"policy","route":"policy","q":"What is the cooling-off period for digital loans?","all":["one day"]}
+{"kind":"policy","route":"policy","q":"What is the cap on a default loss guarantee?","any":["five per cent","five percent","5%","5 per cent"]}
+{"kind":"policy","route":"policy","q":"Where must borrower data be stored?","any":["india"]}
+{"kind":"policy","route":"policy","q":"How must lenders handle digital lending complaints?","any":["nodal","grievance redressal officer"]}
+{"kind":"policy","route":"policy","q":"Must digital lending be reported to credit information companies?","any":["credit information compan","cic"]}
+{"kind":"policy","route":"policy","q":"What key disclosure must a lender give a borrower?","any":["key fact","kfs"]}
+{"kind":"policy","route":"policy","q":"What due diligence is needed before engaging a lending service provider?","any":["due diligence"]}
+{"kind":"policy","route":"policy","q":"What must a lender check before lending?","all":["income","occupation"]}
+{"kind":"policy","route":"policy","q":"Which entities do the digital lending directions apply to?","any":["non-banking","nbfc","commercial banks"]}
+{"kind":"policy","route":"policy","q":"What consent is needed before an app collects borrower data?","any":["consent"]}
+{"kind":"policy","route":"policy","q":"Within how many days must a default loss guarantee be invoked?","all":["120"]}
+{"kind":"policy","route":"policy","q":"In what forms can a default loss guarantee be accepted?","any":["fixed deposit","bank guarantee"]}
+{"kind":"policy","route":"policy","q":"Who can provide a default loss guarantee?","any":["companies act","lending service provider","lsp"]}
+{"kind":"policy","route":"policy","q":"Can a lender or lending service provider store biometric data?","any":["biometric"]}
+{"kind":"policy","route":"policy","q":"What must a lender publish on its website about digital lending?","any":["website"]}
+{"kind":"policy","route":"policy","q":"Are dark patterns allowed when showing loan offers?","any":["dark pattern"]}
+{"kind":"policy","route":"policy","q":"How must the recovery agent be communicated to a borrower?","any":["email","sms"]}
+{"kind":"policy","route":"policy","q":"Can a lender raise a borrower's credit limit automatically?","any":["explicit request","no automatic"]}
+{"kind":"policy","route":"policy","q":"Can a lender keep a processing fee if the borrower exits during the cooling-off period?","any":["processing fee"]}
+{"kind":"policy","route":"policy","q":"What documents must a lender give the borrower after the loan is signed?","any":["sanction letter","key fact"]}
+{"kind":"loan","route":"loan","q":"How risky is a 15000 dollar loan at 14% for 5 years with FICO 720?","all":["Model result","$15,000","60 months"]}
+{"kind":"loan","route":"loan","q":"What is the default probability of a 20000 dollar loan at 18% for 3 years?","all":["Model result","$20,000","18"]}
+{"kind":"loan","route":"loan","q":"Which factors push this loan's risk up?","all":["Why:"]}
+{"kind":"loan","route":"loan","q":"Why was a 5000 dollar loan at 10% for 36 months with income 90000 flagged?","all":["Model result","$5,000","$90,000"]}
+{"kind":"both","route":"both","q":"What must a lender check before lending, and what does the model say about a 15000 dollar loan at 14% with FICO 720?","all":["income","Model result"]}
+{"kind":"both","route":"both","q":"What do the guidelines say about the cooling-off period, and how risky is a 12000 dollar loan at 16% for 3 years?","all":["one day","Model result"]}
+{"kind":"refuse","route":"policy","q":"What is the capital of France?","refuse":true}
+{"kind":"refuse","route":"policy","q":"How do I bake a chocolate cake?","refuse":true}
+{"kind":"refuse","route":"policy","q":"What documents does a lender need for a personal loan?","refuse":true}

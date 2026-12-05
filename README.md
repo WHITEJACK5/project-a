@@ -44,3 +44,19 @@ question, route, loan, chunks, risk, reasons, answer
 ## Status
 
 Design done. Build in progress.
+
+## Evaluation (29 questions, keyword-based checks)
+
+| Check            | First run | After fixes |
+| ---------------- | --------- | ----------- |
+| Overall          | 25/29     | 28/29       |
+| Routing          | 29/29     | 29/29       |
+| Policy answers   | 17/20     | 19/20       |
+| Loan answers     | 3/4       | 4/4         |
+| Both             | 2/2       | 2/2         |
+| Correct refusals | 3/3       | 3/3         |
+
+Fixes: (1) loan fields are read with rules first and every answer shows which fields came from the question (the small model had silently scored a default loan); (2) "complaint" now maps to the rules' word "grievance" and the writer sees 6 chunks, not 4; (3) one eval keyword was too strict ("five percent").
+Known failure: DLG forms question (see debug note).
+
+Limitations: I tuned on this set, so scores are optimistic. Checks are keyword-based. The risk model was trained on US LendingClub data while the policy documents are Indian. A small local model (llama3.2) writes the policy summaries. Every sample loan is rejected at the model's 5% threshold.

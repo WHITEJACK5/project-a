@@ -24,7 +24,7 @@ for path in sorted(glob.glob("data/docs/*.pdf")):
                 continue
             ids.append(f"{name}-{pno}-{j}")
             docs.append(f"[{title}] {chunk}")
-            metas.append({"source": name, "page": pno + 1, "topic": title})
+            metas.append({"source": name, "page": pno + 1, "topic": title, "pno": pno, "j": j})
 
 for i in range(0, len(ids), 500):
     col.add(ids=ids[i:i+500], documents=docs[i:i+500], metadatas=metas[i:i+500])

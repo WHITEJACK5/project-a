@@ -1,0 +1,122 @@
+[
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Into whose bank account must a loan be disbursed?",
+    "route": "policy",
+    "answer": "Yes. According to excerpts [1], [2], [4], [5], and [6], a loan must be disbursed into the bank account of the borrower, except for certain exceptions such as statutory or regulatory mandates, co-lending transactions, and disbursals for specific end use, where the loan is disbursed directly into the bank account of the end-beneficiary.\n\nSources: [1] digital_lending_2025.pdf p9; [2] nbfc_credit_facilities_2025.pdf p17; [3] nbfc_credit_facilities_2025.pdf p32; [4] nbfc_credit_facilities_2025.pdf p17; [5] digital_lending_2025.pdf p9; [6] digital_lending_2025.pdf p9",
+    "secs": 89.7
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "policy",
+    "q": "Can a borrower repay a digital loan through an account controlled by a lending service provider?",
+    "route": "policy",
+    "answer": "Yes.\n\nSources: [1] digital_lending_2025.pdf p9; [2] digital_lending_2025.pdf p9; [3] digital_lending_2025.pdf p5; [4] digital_lending_2025.pdf p10; [5] digital_lending_2025.pdf p5; [6] nbfc_credit_facilities_2025.pdf p17",
+    "secs": 81.5
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Who pays the fees of a lending service provider?",
+    "route": "policy",
+    "answer": "Yes. According to excerpt [4], RE shall ensure that any fees, charges, reimbursements, etc. payable to LSP are paid directly by the RE and are not charged to or collected from the borrowers separately by LSP.\n\nSources: [1] digital_lending_2025.pdf p9; [2] digital_lending_2025.pdf p15; [3] digital_lending_2025.pdf p5; [4] digital_lending_2025.pdf p5; [5] nbfc_credit_facilities_2025.pdf p10; [6] digital_lending_2025.pdf p15",
+    "secs": 68.6
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What must the digital view of loan offers show when a lending service provider works with several lenders?",
+    "route": "policy",
+    "answer": "Yes. According to [1], the digital view of loan offers from matching lenders shall include the name(s) of the lender(s) extending the loan offer, amount and tenor of loan, APR, monthly repayment obligation and penal charges (if applicable), in a way which enables the borrower to make a fair comparison between various offers.\n\nSources: [1] nbfc_credit_facilities_2025.pdf p15; [2] digital_lending_2025.pdf p7; [3] digital_lending_2025.pdf p5; [4] digital_lending_2025.pdf p6; [5] digital_lending_2025.pdf p5; [6] nbfc_credit_facilities_2025.pdf p8",
+    "secs": 85.9
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "When can a borrower take a complaint to the RBI Complaint Management System?",
+    "route": "policy",
+    "answer": "Yes. According to excerpts [1], [2], [4], [5], and [6], a borrower can take a complaint to the RBI Complaint Management System if the complaint lodged by the borrower against the NBFC or the LSP engaged by the NBFC is rejected wholly or partly by the NBFC, or the borrower is not satisfied with the reply; or the borrower has not received any reply within 30 days of receipt of complaint by the NBFC.\n\nSources: [1] digital_lending_2025.pdf p11; [2] nbfc_credit_facilities_2025.pdf p19; [3] digital_lending_2025.pdf p10; [4] digital_lending_2025.pdf p8; [5] nbfc_credit_facilities_2025.pdf p19; [6] nbfc_credit_facilities_2025.pdf p16",
+    "secs": 105.4
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "How quickly must data processed outside India be brought back?",
+    "route": "policy",
+    "answer": "Yes. According to excerpt [2], in case the data is processed outside India, the same shall be deleted from servers outside India and brought back to India within 24 hours of processing.\n\nSources: [1] nbfc_credit_facilities_2025.pdf p20; [2] digital_lending_2025.pdf p12; [3] nbfc_credit_facilities_2025.pdf p20; [4] nbfc_credit_facilities_2025.pdf p18; [5] nbfc_credit_facilities_2025.pdf p19; [6] cic_internal_ombudsman_2026.pdf p13",
+    "secs": 91.2
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "policy",
+    "q": "Can a lending app access a borrower's contact list or call logs?",
+    "route": "policy",
+    "answer": "Yes. [1], [2], [3], [5] all mention that a one-time access can be taken for camera, microphone, location or any other facility necessary for the purpose of on-boarding/ KYC requirements only, with the explicit consent of the borrower.\n\nSources: [1] digital_lending_2025.pdf p11; [2] digital_lending_2025.pdf p11; [3] nbfc_credit_facilities_2025.pdf p19; [4] digital_lending_2025.pdf p5; [5] digital_lending_2025.pdf p12; [6] digital_lending_2025.pdf p9",
+    "secs": 95.8
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "policy",
+    "q": "Where must lenders report the digital lending apps they use?",
+    "route": "policy",
+    "answer": "Yes.\n\nSources: [1] digital_lending_2025.pdf p5; [2] nbfc_credit_facilities_2025.pdf p8; [3] digital_lending_2025.pdf p13; [4] digital_lending_2025.pdf p14; [5] digital_lending_2025.pdf p21; [6] digital_lending_2025.pdf p13",
+    "secs": 95.6
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "policy",
+    "q": "Can the default loss guarantee be reinstated after it has been invoked?",
+    "route": "policy",
+    "answer": "Yes. [4]\n\nSources: [1] digital_lending_2025.pdf p18; [2] digital_lending_2025.pdf p4; [3] nbfc_credit_facilities_2025.pdf p7; [4] nbfc_credit_facilities_2025.pdf p26; [5] digital_lending_2025.pdf p15; [6] nbfc_credit_facilities_2025.pdf p27",
+    "secs": 50.9
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "policy",
+    "q": "How often must lending service providers disclose their default loss guarantee portfolios?",
+    "route": "policy",
+    "answer": "Yes.\n\nSources: [1] digital_lending_2025.pdf p4; [2] digital_lending_2025.pdf p16; [3] digital_lending_2025.pdf p15; [4] digital_lending_2025.pdf p17; [5] digital_lending_2025.pdf p24; [6] nbfc_credit_facilities_2025.pdf p27",
+    "secs": 97.8
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "refuse",
+    "q": "What is the maximum interest rate RBI allows on digital loans?",
+    "route": "policy",
+    "answer": "Yes.\n\nSources: [1] digital_lending_2025.pdf p24; [2] nbfc_credit_facilities_2025.pdf p37; [3] digital_lending_2025.pdf p10; [4] digital_lending_2025.pdf p3; [5] digital_lending_2025.pdf p19; [6] digital_lending_2025.pdf p3",
+    "secs": 73.1
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "refuse",
+    "q": "What fine does RBI impose for breaking these directions?",
+    "route": "policy",
+    "answer": "Yes.\n\nSources: [1] nbfc_credit_facilities_2025.pdf p50; [2] digital_lending_2025.pdf p20; [3] nbfc_credit_facilities_2025.pdf p50; [4] digital_lending_2025.pdf p20; [5] nbfc_credit_facilities_2025.pdf p51; [6] nbfc_credit_facilities_2025.pdf p6",
+    "secs": 75.0
+  }
+]

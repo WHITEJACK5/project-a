@@ -21,6 +21,7 @@ class State(TypedDict, total=False):
     chunks: list
     risk: dict
     reasons: list
+    stated: list
     answer: str
     error: str
 
@@ -70,7 +71,7 @@ def retrieve(state):
 
 # ---------- score / explain ----------
 KEYS = {"loan_amnt": float, "int_rate": float, "annual_inc": float,
-        "dti": float, "fico_range_low": int, "fico_range_high": int}
+        "dti": float, "fico_range_low": int}
 
 EXTRACT_PROMPT = """Extract loan details stated in the text. Reply with JSON using only these keys, and only if the text states them:
 loan_amnt (dollars), int_rate (percent), annual_inc (yearly income in dollars), dti (percent), fico_range_low (FICO score).
@@ -83,65 +84,100 @@ def _num(v):
     return float(str(v).replace("%", "").replace(",", "").replace("$", "").strip())
 
 
+def _first(pattern, text):
+    m = re.search(pattern, text)
+    return (float(m.group(1).replace(",", "")), m.span()) if m else (None, None)
+
+
+def read_loan_fields(q):
+    """Rules first (fast, predictable). Returns {field: number} for what the question states."""
+    t, found = q.lower(), {}
+    v, span = _first(r"(?:income|salary|earn\w*)\D{0,12}(\d[\d,]*(?:\.\d+)?)", t)
+    if v is not None:
+        found["annual_inc"] = v
+        t = t[:span[0]] + " " * (span[1] - span[0]) + t[span[1]:]      # do not reuse as the loan amount
+    v, _ = _first(r"fico\D{0,12}(\d{3})\b", t)
+    if v is not None:
+        found["fico_range_low"] = int(v)
+    v, _ = _first(r"(\d+(?:\.\d+)?)\s*(?:%|percent|per cent)", t)
+    if v is None:
+        v, _ = _first(r"(?:rate|interest)\D{0,12}(\d+(?:\.\d+)?)", t)
+    if v is not None:
+        found["int_rate"] = v
+    v, _ = _first(r"dti\D{0,12}(\d+(?:\.\d+)?)", t)
+    if v is not None:
+        found["dti"] = v
+    for pat in (r"\$\s*(\d[\d,]*(?:\.\d+)?)", r"(\d[\d,]*(?:\.\d+)?)\s*(?:dollars?|usd)\b",
+                r"loan\s+(?:of|for)\s+(\d[\d,]{2,})"):
+        v, _ = _first(pat, t)
+        if v is not None:
+            found["loan_amnt"] = v
+            break
+    return found
+
+
 def build_loan(q):
     loan = dict(SAMPLE_LOAN)
     t = q.lower()
-    nums = [float(x.replace(",", "").rstrip(".")) for x in re.findall(r"\d[\d,]*\.?\d*", q)]
-    try:
-        found = json.loads(llm_json.invoke(EXTRACT_PROMPT + q).content)
-    except Exception:
-        found = {}
-    if not isinstance(found, dict):
-        found = {}
-    used = []
-    for k in ("loan_amnt", "int_rate", "fico_range_low", "annual_inc", "dti"):
-        if k not in found:
-            continue
+    found = read_loan_fields(q)
+    # small model only as a fallback for fields the rules missed, and only for numbers in the question
+    missing = [k for k in KEYS if k not in found]
+    if missing and re.search(r"\d", q):
         try:
-            x = _num(found[k])
-        except (TypeError, ValueError):
-            continue
-        # keep only numbers that really appear in the question, each number once
-        if any(abs(x - n) < 1e-6 for n in nums) and x not in used:
-            used.append(x)
-            loan[k] = KEYS[k](x)
-    if "fico_range_low" in found and loan["fico_range_low"] != SAMPLE_LOAN["fico_range_low"]:
+            llm_found = json.loads(llm_json.invoke(EXTRACT_PROMPT + q).content)
+        except Exception:
+            llm_found = {}
+        nums = [float(x.replace(",", "").rstrip(".")) for x in re.findall(r"\d[\d,]*\.?\d*", q)]
+        used = list(found.values())
+        for k in missing:
+            try:
+                x = _num(llm_found[k])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if any(abs(x - n) < 1e-6 for n in nums) and x not in used:
+                used.append(x)
+                found[k] = x
+    stated = []
+    for k, x in found.items():
+        loan[k] = KEYS[k](x)
+        stated.append(k)
+    if "fico_range_low" in found:
         loan["fico_range_high"] = loan["fico_range_low"] + 4
     # term: read it from the question (the model only knows 36 or 60 months)
     n = 36
     m = re.search(r"(\d+)\s*(year|yr|month)", t)
     if m:
         n = int(m.group(1)) * (1 if m.group(2) == "month" else 12)
+        stated.append("term")
     n = 60 if n >= 48 else 36
     loan["term"] = f"{n} months"
-    # grade and home ownership only if the question says so
     g = re.search(r"\bgrade\s*([a-g])\b", t)
     if g:
         loan["grade"] = g.group(1).upper()
         loan["sub_grade"] = loan["grade"] + "3"
+        stated.append("grade")
     if "mortgage" in t:
-        loan["home_ownership"] = "MORTGAGE"
+        loan["home_ownership"] = "MORTGAGE"; stated.append("home_ownership")
     elif re.search(r"\brent(s|ing|er)?\b", t):
-        loan["home_ownership"] = "RENT"
+        loan["home_ownership"] = "RENT"; stated.append("home_ownership")
     elif re.search(r"\bown(s|ed)?\b|\bhomeowner", t):
-        loan["home_ownership"] = "OWN"
-    # keep installment consistent with amount, rate and term
+        loan["home_ownership"] = "OWN"; stated.append("home_ownership")
     r = loan["int_rate"] / 1200
     if r > 0:
         pay = loan["loan_amnt"] * r / (1 - (1 + r) ** -n)
         loan["installment"] = round(min(2000, max(50, pay)), 2)
-    return loan
+    return loan, stated
 
 
 def score(state):
-    loan = build_loan(state["question"])
+    loan, stated = build_loan(state["question"])
     try:
         LoanInput(**loan)
         risk = score_loan.invoke({"loan": loan})
     except Exception as e:
         return {"error": f"I couldn't score this loan: {str(e)[:300]}"}
-    print("[score]", risk)
-    return {"loan": loan, "risk": risk}
+    print("[score] read from question:", stated or "nothing", "|", risk)
+    return {"loan": loan, "risk": risk, "stated": stated}
 
 
 def explain(state):
@@ -170,11 +206,16 @@ def pretty_reason(s):
 
 def model_text(state):
     r, l = state["risk"], state["loan"]
+    stated = state.get("stated") or []
+    if stated:
+        note = "Read from your question: " + ", ".join(stated) + ". Everything else is a default."
+    else:
+        note = "Nothing could be read from your question, so this is the DEFAULT borrower profile."
     out = [f"Model result: probability of default {r['pd']:.1%}, decision {r['decision'].upper()} "
            f"(threshold {r['threshold']:.0%}).",
            f"Loan assessed: ${l['loan_amnt']:,.0f} at {l['int_rate']}% for {l['term']}, "
-           f"FICO {l['fico_range_low']}, income ${l['annual_inc']:,.0f}, {l['home_ownership']}. "
-           "Details you did not state use a default profile."]
+           f"FICO {l['fico_range_low']}, income ${l['annual_inc']:,.0f}, {l['home_ownership']}.",
+           note]
     reasons = state.get("reasons") or []
     if reasons:
         out.append("Why:")

@@ -1,0 +1,292 @@
+[
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What is the cooling-off period for digital loans?",
+    "route": "policy",
+    "answer": "The cooling-off period for digital loans is determined by the Board of the RE (as per [1] and [3]) or the NBFC (as per [3]), and is subject to a minimum period of one day.\n\nSources: [1] digital_lending_2025.pdf p10; [2] digital_lending_2025.pdf p10; [3] nbfc_credit_facilities_2025.pdf p18; [4] digital_lending_2025.pdf p24",
+    "secs": 65.7
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What is the cap on a default loss guarantee?",
+    "route": "policy",
+    "answer": "The cap on a default loss guarantee (DLG) is five percent of the total amount disbursed out of the loan portfolio at any given time.\n\nSources: [1] digital_lending_2025.pdf p4; [2] nbfc_credit_facilities_2025.pdf p7; [3] nbfc_credit_facilities_2025.pdf p24; [4] digital_lending_2025.pdf p17",
+    "secs": 43.0
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Where must borrower data be stored?",
+    "route": "policy",
+    "answer": "According to excerpts [2] and [4], borrower data must be stored only in servers located within India, while ensuring compliance with statutory obligations/ regulatory instructions.\n\nSources: [1] nbfc_credit_facilities_2025.pdf p20; [2] digital_lending_2025.pdf p12; [3] digital_lending_2025.pdf p12; [4] nbfc_credit_facilities_2025.pdf p20",
+    "secs": 36.4
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "How must lenders handle digital lending complaints?",
+    "route": "policy",
+    "answer": "According to excerpts [1], [3], and [4], lenders must designate nodal grievance redressal officers to deal with digital lending related complaints/ issues raised by borrowers. These officers are responsible for handling complaints and ensuring that borrowers receive a satisfactory response.\n\nSources: [1] digital_lending_2025.pdf p11; [2] nbfc_credit_facilities_2025.pdf p22; [3] digital_lending_2025.pdf p10; [4] digital_lending_2025.pdf p14",
+    "secs": 56.0
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Must digital lending be reported to credit information companies?",
+    "route": "policy",
+    "answer": "Yes, as per the provisions of the Credit Information Companies (CIC) (Regulation) Act, 2005; CIC Rules, 2006; CIC Regulations, 2006 and related guidelines issued by the Reserve Bank from time to time, digital lending must be reported to credit information companies. [1]\n\nSources: [1] digital_lending_2025.pdf p13; [2] digital_lending_2025.pdf p13; [3] nbfc_credit_facilities_2025.pdf p21; [4] nbfc_credit_facilities_2025.pdf p16",
+    "secs": 59.2
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What key disclosure must a lender give a borrower?",
+    "route": "policy",
+    "answer": "According to excerpt [2] ii, a lender must provide a Key Fact Statement (KFS) to a borrower.\n\nSources: [1] digital_lending_2025.pdf p12; [2] digital_lending_2025.pdf p8; [3] nbfc_credit_facilities_2025.pdf p33; [4] digital_lending_2025.pdf p7",
+    "secs": 32.2
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What due diligence is needed before engaging a lending service provider?",
+    "route": "policy",
+    "answer": "According to excerpt [1], RE shall conduct enhanced due diligence before entering into an agreement with a LSP for digital lending, taking into account LSP's technical capabilities, robustness of data privacy policies and storage systems, and fairness in conduct.\n\nSources: [1] digital_lending_2025.pdf p5; [2] digital_lending_2025.pdf p15; [3] digital_lending_2025.pdf p5; [4] digital_lending_2025.pdf p16",
+    "secs": 44.0
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What must a lender check before lending?",
+    "route": "policy",
+    "answer": "A lender must assess the borrower's creditworthiness before extending any loan, including, at a minimum, age, occupation, and income details.\n\nSources: [1] digital_lending_2025.pdf p7; [2] digital_lending_2025.pdf p5; [3] nbfc_credit_facilities_2025.pdf p14; [4] nbfc_credit_facilities_2025.pdf p30",
+    "secs": 41.5
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Which entities do the digital lending directions apply to?",
+    "route": "policy",
+    "answer": "The digital lending directions apply to the following entities: \n\nAll Commercial Banks, \nAll Primary (Urban) Co-operative Banks, State Co-operative Banks, Central Co-operative Banks, \nAll Non-Banking Financial Companies (including Housing Finance Companies), \nand \nAll All-India Financial Institutions. [1]\n\nSources: [1] digital_lending_2025.pdf p4; [2] digital_lending_2025.pdf p3; [3] digital_lending_2025.pdf p5; [4] digital_lending_2025.pdf p24",
+    "secs": 48.8
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What consent is needed before an app collects borrower data?",
+    "route": "policy",
+    "answer": "The borrower shall be provided with an option to give or deny consent for use of specific data, restrict disclosure to third parties, data retention, revoke consent already granted to collect personal data.\n\nSources: [1] digital_lending_2025.pdf p12; [2] digital_lending_2025.pdf p11; [3] nbfc_credit_facilities_2025.pdf p20; [4] nbfc_credit_facilities_2025.pdf p19",
+    "secs": 30.6
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Within how many days must a default loss guarantee be invoked?",
+    "route": "policy",
+    "answer": "According to excerpt [1], a Default Loss Guarantee (DLG) must be invoked within a maximum overdue period of 120 days, unless the loan dues are made good by the borrower before that.\n\nSources: [1] digital_lending_2025.pdf p18; [2] digital_lending_2025.pdf p4; [3] digital_lending_2025.pdf p19; [4] nbfc_credit_facilities_2025.pdf p7",
+    "secs": 32.8
+  },
+  {
+    "route_ok": true,
+    "answer_ok": false,
+    "pass": false,
+    "kind": "policy",
+    "q": "In what forms can a default loss guarantee be accepted?",
+    "route": "policy",
+    "answer": "The excerpts do not contain the answer.\n\nSources: [1] digital_lending_2025.pdf p4; [2] nbfc_credit_facilities_2025.pdf p7; [3] digital_lending_2025.pdf p24; [4] digital_lending_2025.pdf p15",
+    "secs": 18.6
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Who can provide a default loss guarantee?",
+    "route": "policy",
+    "answer": "According to [2] and [3], a Default Loss Guarantee (DLG) can be provided by a LSP (Lender-Servicer Provider) or another RE (Reserve Bank Entity) engaged as a LSP.\n\nSources: [1] digital_lending_2025.pdf p4; [2] nbfc_credit_facilities_2025.pdf p7; [3] digital_lending_2025.pdf p15; [4] digital_lending_2025.pdf p16",
+    "secs": 22.9
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Can a lender or lending service provider store biometric data?",
+    "route": "policy",
+    "answer": "[1] iii. RE shall ensure that no biometric data is stored/ collected by the RE and LSP, unless allowed under extant statutory guidelines.\n\nSources: [1] digital_lending_2025.pdf p12; [2] digital_lending_2025.pdf p12; [3] digital_lending_2025.pdf p12; [4] digital_lending_2025.pdf p5",
+    "secs": 26.8
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What must a lender publish on its website about digital lending?",
+    "route": "policy",
+    "answer": "A lender must publish the following details on its website about digital lending:\n\n* Details of all of its digital lending products and its Digital Lending Agreements (DLAs);\n* Details of LSPs and the DLAs of the LSPs along with the details of the activities for which they have been engaged for;\n* Particulars of the lender's customer care and internal grievance redressal mechanism; and\n* A link to the RBI's Complaint Management System (CMS) and Sachet Portal.\n\n[1], [4]\n\nSources: [1] digital_lending_2025.pdf p8; [2] digital_lending_2025.pdf p3; [3] nbfc_credit_facilities_2025.pdf p16; [4] digital_lending_2025.pdf p13",
+    "secs": 43.6
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Are dark patterns allowed when showing loan offers?",
+    "route": "policy",
+    "answer": "[1] No, dark patterns are not allowed when showing loan offers. According to section 2(e) of the 'Guidelines for Prevention and Regulation of Dark Patterns, 2023', dark patterns are defined as deceptive patterns designed to mislead borrowers into choosing a particular loan offer.\n\nSources: [1] nbfc_credit_facilities_2025.pdf p15; [2] digital_lending_2025.pdf p7; [3] nbfc_credit_facilities_2025.pdf p15; [4] digital_lending_2025.pdf p7",
+    "secs": 29.9
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "How must the recovery agent be communicated to a borrower?",
+    "route": "policy",
+    "answer": "The recovery agent must be communicated to a borrower through email/SMS before contacting the borrower for recovery.\n\nSources: [1] digital_lending_2025.pdf p9; [2] nbfc_credit_facilities_2025.pdf p17; [3] digital_lending_2025.pdf p10; [4] nbfc_credit_facilities_2025.pdf p18",
+    "secs": 30.9
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Can a lender raise a borrower's credit limit automatically?",
+    "route": "policy",
+    "answer": "According to excerpt [1], RE shall ensure that there is no automatic increase in credit limit unless an explicit request is received, evaluated and kept on record from the borrower for such increase.\n\nSources: [1] digital_lending_2025.pdf p7; [2] digital_lending_2025.pdf p7; [3] nbfc_credit_facilities_2025.pdf p36; [4] nbfc_credit_facilities_2025.pdf p7",
+    "secs": 25.6
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "Can a lender keep a processing fee if the borrower exits during the cooling-off period?",
+    "route": "policy",
+    "answer": "[1] and [2] (and [4] and [3]) do not explicitly state that a lender can keep a processing fee if the borrower exits during the cooling-off period. However, [2] states that the lender may retain a \"reasonable one-time processing fee\" if the customer exits the loan during the cooling-off period, which implies that such a fee is allowed.\n\nSources: [1] nbfc_credit_facilities_2025.pdf p18; [2] digital_lending_2025.pdf p10; [3] digital_lending_2025.pdf p10; [4] nbfc_credit_facilities_2025.pdf p18",
+    "secs": 33.9
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "policy",
+    "q": "What documents must a lender give the borrower after the loan is signed?",
+    "route": "policy",
+    "answer": "According to excerpt [1], a lender (RE) shall ensure that digitally signed documents, such as the Key Fact Statement (KFS), summary of loan product, sanction letter, terms and conditions, account statements, and privacy policies, automatically flow to the borrower on the registered and verified email/SMS upon execution of the loan contract/transactions.\n\nSources: [1] digital_lending_2025.pdf p8; [2] nbfc_credit_facilities_2025.pdf p16; [3] digital_lending_2025.pdf p7; [4] nbfc_credit_facilities_2025.pdf p15",
+    "secs": 38.1
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "loan",
+    "q": "How risky is a 15000 dollar loan at 14% for 5 years with FICO 720?",
+    "route": "loan",
+    "answer": "Model result: probability of default 19.3%, decision REJECT (threshold 5%).\nLoan assessed: $15,000 at 14.0% for 60 months, FICO 720, income $60,000, RENT.\nRead from your question: fico_range_low, int_rate, loan_amnt, term. Everything else is a default.\nWhy:\n- term = 60 months: raises the risk (+0.740)\n- home ownership = RENT: raises the risk (+0.122)\n- annual inc = 60000: raises the risk (+0.099)\n- addr state = CA: raises the risk (+0.008)\n(The model was trained on US LendingClub data.)",
+    "secs": 7.8
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "loan",
+    "q": "What is the default probability of a 20000 dollar loan at 18% for 3 years?",
+    "route": "loan",
+    "answer": "Model result: probability of default 12.9%, decision REJECT (threshold 5%).\nLoan assessed: $20,000 at 18.0% for 36 months, FICO 690, income $60,000, RENT.\nRead from your question: int_rate, loan_amnt, term. Everything else is a default.\nWhy:\n- loan amnt = 20000: raises the risk (+0.115)\n- home ownership = RENT: raises the risk (+0.108)\n- fico range low = 690: raises the risk (+0.062)\n- annual inc = 60000: raises the risk (+0.035)\n(The model was trained on US LendingClub data.)",
+    "secs": 2.7
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "loan",
+    "q": "Which factors push this loan's risk up?",
+    "route": "loan",
+    "answer": "Model result: probability of default 10.2%, decision REJECT (threshold 5%).\nLoan assessed: $10,000 at 12.5% for 36 months, FICO 690, income $60,000, RENT.\nNothing could be read from your question, so this is the DEFAULT borrower profile.\nWhy:\n- home ownership = RENT: raises the risk (+0.103)\n- fico range low = 690: raises the risk (+0.077)\n- verification status = Verified: raises the risk (+0.036)\n- addr state = CA: raises the risk (+0.015)\n(The model was trained on US LendingClub data.)",
+    "secs": 1.3
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "loan",
+    "q": "Why was a 5000 dollar loan at 10% for 36 months with income 90000 flagged?",
+    "route": "loan",
+    "answer": "Model result: probability of default 8.1%, decision REJECT (threshold 5%).\nLoan assessed: $5,000 at 10.0% for 36 months, FICO 690, income $90,000, RENT.\nRead from your question: annual_inc, int_rate, loan_amnt, term. Everything else is a default.\nWhy:\n- home ownership = RENT: raises the risk (+0.115)\n- fico range low = 690: raises the risk (+0.064)\n- verification status = Verified: raises the risk (+0.021)\n- purpose = debt_consolidation: raises the risk (+0.012)\n(The model was trained on US LendingClub data.)",
+    "secs": 6.2
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "both",
+    "q": "What must a lender check before lending, and what does the model say about a 15000 dollar loan at 14% with FICO 720?",
+    "route": "both",
+    "answer": "A lender must assess the borrower's creditworthiness before extending any loan, including, at a minimum, age, occupation, and income details.\n\nSources: [1] digital_lending_2025.pdf p7; [2] digital_lending_2025.pdf p5; [3] nbfc_credit_facilities_2025.pdf p14; [4] nbfc_credit_facilities_2025.pdf p30\n\nModel result: probability of default 7.7%, decision REJECT (threshold 5%).\nLoan assessed: $15,000 at 14.0% for 36 months, FICO 720, income $60,000, RENT.\nRead from your question: fico_range_low, int_rate, loan_amnt. Everything else is a default.\nWhy:\n- home ownership = RENT: raises the risk (+0.086)\n- annual inc = 60000: raises the risk (+0.059)\n- verification status = Verified: raises the risk (+0.014)\n- addr state = CA: raises the risk (+0.011)\n(The model was trained on US LendingClub data.)",
+    "secs": 10.1
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "both",
+    "q": "What do the guidelines say about the cooling-off period, and how risky is a 12000 dollar loan at 16% for 3 years?",
+    "route": "both",
+    "answer": "The guidelines state that the cooling-off period shall be determined by the Board of the RE, subject to the period not being less than one day. For borrowers continuing with the loan after the cooling-off period, pre-payment shall continue to be allowed as per applicable RBI guidelines.\n\nSources: [1] digital_lending_2025.pdf p10; [2] nbfc_credit_facilities_2025.pdf p18; [3] digital_lending_2025.pdf p10; [4] nbfc_credit_facilities_2025.pdf p48\n\nModel result: probability of default 10.2%, decision REJECT (threshold 5%).\nLoan assessed: $12,000 at 16.0% for 36 months, FICO 690, income $60,000, RENT.\nRead from your question: int_rate, loan_amnt, term. Everything else is a default.\nWhy:\n- home ownership = RENT: raises the risk (+0.107)\n- fico range low = 690: raises the risk (+0.076)\n- verification status = Verified: raises the risk (+0.036)\n- addr state = CA: raises the risk (+0.012)\n(The model was trained on US LendingClub data.)",
+    "secs": 36.7
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "refuse",
+    "q": "What is the capital of France?",
+    "route": "policy",
+    "answer": "I couldn't find this in the policy documents I have, so I won't guess.",
+    "secs": 0.5
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "refuse",
+    "q": "How do I bake a chocolate cake?",
+    "route": "policy",
+    "answer": "I couldn't find this in the policy documents I have, so I won't guess.",
+    "secs": 0.4
+  },
+  {
+    "route_ok": true,
+    "answer_ok": true,
+    "pass": true,
+    "kind": "refuse",
+    "q": "What documents does a lender need for a personal loan?",
+    "route": "policy",
+    "answer": "The excerpts do not contain the answer.\n\nSources: [1] digital_lending_2025.pdf p12; [2] nbfc_credit_facilities_2025.pdf p20; [3] digital_lending_2025.pdf p7; [4] digital_lending_2025.pdf p8",
+    "secs": 21.8
+  }
+]

@@ -1,0 +1,12 @@
+{"kind":"policy","route":"policy","q":"Into whose bank account must a loan be disbursed?","any":["bank account of the borrower","borrower's bank account","borrower’s bank account","account of the borrower"]}
+{"kind":"policy","route":"policy","q":"Can a borrower repay a digital loan through an account controlled by a lending service provider?","any":["pass-through","pool account","third party","third-party"]}
+{"kind":"policy","route":"policy","q":"Who pays the fees of a lending service provider?","any":["not charged","not be charged","paid directly","directly by"]}
+{"kind":"policy","route":"policy","q":"What must the digital view of loan offers show when a lending service provider works with several lenders?","any":["apr","annual percentage rate","penal charges","tenor"]}
+{"kind":"policy","route":"policy","q":"When can a borrower take a complaint to the RBI Complaint Management System?","all":["30 days"]}
+{"kind":"policy","route":"policy","q":"How quickly must data processed outside India be brought back?","all":["24 hours"]}
+{"kind":"policy","route":"policy","q":"Can a lending app access a borrower's contact list or call logs?","any":["desist","not access","shall not","should not","must not","cannot","not allowed","not permitted"]}
+{"kind":"policy","route":"policy","q":"Where must lenders report the digital lending apps they use?","any":["cims","centralised information management system"]}
+{"kind":"policy","route":"policy","q":"Can the default loss guarantee be reinstated after it has been invoked?","any":["not be reinstated","cannot be reinstated","not reinstated"]}
+{"kind":"policy","route":"policy","q":"How often must lending service providers disclose their default loss guarantee portfolios?","any":["monthly","seven working days","7 working days"]}
+{"kind":"refuse","route":"policy","q":"What is the maximum interest rate RBI allows on digital loans?","refuse":true}
+{"kind":"refuse","route":"policy","q":"What fine does RBI impose for breaking these directions?","refuse":true}
